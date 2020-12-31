@@ -28,3 +28,4 @@
 | :--------: | :-----------------------------: |
 | [2020-12-29](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-29%5D---Study) |            해시, BFS            |
 | [2020-12-30](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-30%5D-Study) | 구현, 그리디, 다이나믹 프로래밍 |
+| [2020-12-31](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-31%5D-Study) | 다익스트라, 백트래킹, 브루트포스 |

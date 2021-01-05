@@ -97,7 +97,7 @@ Q12. CDC는 무엇이며 구현 방법은 무엇입니까?
 
 Q13. 내부 repository를 사용하는 이유에 대해 어떻게 생각하는지 말해주세요.
 
-Q14. Ingercepter와 Filter의 순서와 차이점은?
+Q14. Intercepter와 Filter의 순서와 차이점은?
 
 Q15. Static function의 특징에 대해 설명해주세요.
 

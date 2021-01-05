@@ -36,4 +36,4 @@
 
 |    날짜    |              분류               |
 | :--------: | :-----------------------------: |
-| [2021-01-05](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-29%5D---Study) |            해시, BFS            |
+| [2021-01-05](https://github.com/Songwonseok/CS-Study/wiki/2021-01-05---Study) |           fgvh          |

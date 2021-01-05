@@ -1,7 +1,11 @@
 ### [🏡  Home](https://github.com/Songwonseok/CS-Study/wiki)
 
-### [📄 면접질문](https://github.com/Songwonseok/CS-Study/wiki/interview-list)
 
+### 📄  Documents
+- [면접질문 리스트](https://github.com/Songwonseok/CS-Study/wiki/interview-list)
+
+
+### 📝 Study
 <details><summary> 📆 Week1 Study</summary>
 
 <br>

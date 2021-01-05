@@ -23,9 +23,17 @@
 | 20:00 ~ 21:00 |       알고리즘 코드리뷰       |
 
 ## 📚 알고리즘 문제
+### 📅 1주차
 
 |    날짜    |              분류               |
 | :--------: | :-----------------------------: |
 | [2020-12-29](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-29%5D---Study) |            해시, BFS            |
 | [2020-12-30](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-30%5D-Study) | 구현, 그리디, 다이나믹 프로래밍 |
 | [2020-12-31](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-31%5D-Study) | 다익스트라, 백트래킹, 브루트포스 |
+
+
+### 📅 2주차
+
+|    날짜    |              분류               |
+| :--------: | :-----------------------------: |
+| [2021-01-05](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-29%5D---Study) |            해시, BFS            |

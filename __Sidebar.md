@@ -9,3 +9,13 @@
 - [[2020-12-31]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-31%5D-Study)
 
 </details>
+
+
+<details><summary> 📆 Week2 Study</summary>
+
+<br>
+
+-[[2021-01-05]- Study](https://github.com/Songwonseok/CS-Study/wiki/2021-01-05---Study)
+
+</details>
+

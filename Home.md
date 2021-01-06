@@ -37,4 +37,4 @@
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
 | [2021-01-05](https://github.com/Songwonseok/CS-Study/wiki/2021-01-05---Study) | MST, 문자열, 이분탐색, 정규 표현식 |
-| [2021-01-06](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-06%5D-Study) | 다이나믹 프로그래밍, 그리디, 트리, 시뮬레이션|
+| [2021-01-06](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-06%5D-Study) | 그리디, 문자열, 시뮬레이션, 트리 |

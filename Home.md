@@ -28,7 +28,7 @@
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
 | [2020-12-29](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-29%5D---Study) |            해시, BFS            |
-| [2020-12-30](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-30%5D-Study) | 구현, 그리디, 다이나믹 프로래밍 |
+| [2020-12-30](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-30%5D-Study) | 구현, 그리디, 다이나믹 프로그래밍 |
 | [2020-12-31](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-31%5D-Study) | 다익스트라, 백트래킹, 브루트포스 |
 
 
@@ -37,3 +37,4 @@
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
 | [2021-01-05](https://github.com/Songwonseok/CS-Study/wiki/2021-01-05---Study) | MST, 문자열, 이분탐색, 정규 표현식 |
+| [2021-01-06](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-06%5D-Study) | 다이나믹 프로그래밍, 그리디, 트리, 시뮬레이션|

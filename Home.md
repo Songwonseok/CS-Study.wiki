@@ -43,5 +43,5 @@
 
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
-| [2021-01-11](https://github.com/Songwonseok/CS-Study/wiki/2021-01-11-Study) | 다이나믹 프로그래밍, 힙, 해시, 투 포인터 |
+| [2021-01-11](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-01-11%5D-Study) | 다이나믹 프로그래밍, 힙, 해시, 투 포인터 |
 

@@ -3,6 +3,7 @@
 
 ### 📄  Documents
 - [면접질문 리스트](https://github.com/Songwonseok/CS-Study/wiki/interview-list)
+- [면접질문 리스트2](https://github.com/Songwonseok/CS-Study/wiki/%EB%A9%B4%EC%A0%91-%EC%A7%88%EB%AC%B8%EB%A6%AC%EC%8A%A4%ED%8A%B82)
 
 
 ### 📝 Study

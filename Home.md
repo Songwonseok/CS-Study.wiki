@@ -12,6 +12,7 @@
 | ------ | ---------------------------------------------- |
 | 송원석 | [@Songwonseok](https://github.com/Songwonseok) |
 | 박민식 | [@akstlrdlsms](https://github.com/akstlrdlsms) |
+| 남동해 | [@namdh9011](https://github.com/namdh9011) |
 
 ## 💻타임 테이블
 

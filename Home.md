@@ -48,6 +48,8 @@
 | [2021-01-12](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-12%5D-Study) | 힙, 정렬, 그리디, 브루트포스 |
 | [2021-01-13](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-13%5D-Study) | 이분탐색, 누적 합, 플로이드-와샬, 시뮬레이션 |
 | [2021-01-14](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-14%5D-Study) | 스택, 큐, 힙, 퀵 정렬, 병합 정렬 |
+| [2021-01-15](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-15%5D-Study) | 분할정복, DFS, 이분탐색, BFS/DFS |
+
 
 
 

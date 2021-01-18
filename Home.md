@@ -54,7 +54,7 @@
 
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
-| [2021-01-18](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-01-18%5D-Study) | 자료구조, 정렬, 해시,구현 |
+| [2021-01-18](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-18%5D-Study) | 자료구조, 정렬, 해시,구현 |
 
 
 

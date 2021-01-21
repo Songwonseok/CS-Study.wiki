@@ -56,6 +56,9 @@
 | :--------: | :---------------------------------------: |
 | [2021-01-18](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-18%5D-Study) | 자료구조, 정렬, 해시, 구현 |
 | [2021-01-20](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-20%5D-Study) | 배낭 문제(DP), 그리디, 분할정복, 비트마스킹  |
+| [2021-01-21](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-21%5D-Study) | 비트마스킹, 최장 증가 수열(LCS), 브루트포스, 구현  |
+
+
 
 
 

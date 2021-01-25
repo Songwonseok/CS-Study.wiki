@@ -60,6 +60,14 @@
 | [2021-01-22](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-22%5D-Study) | 정렬, 그리디, DP, 구현, 그래프 |
 
 
+### 📅 5주차
+
+|    날짜    |              분류               |
+| :--------: | :---------------------------------------: |
+| [2021-01-25](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-25%5D-Study) | 최장 증가 수열, 비트마스크, 트리 |
+
+
+
 
 
 

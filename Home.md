@@ -57,7 +57,7 @@
 | [2021-01-18](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-18%5D-Study) | 자료구조, 정렬, 해시, 구현 |
 | [2021-01-20](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-20%5D-Study) | 배낭 문제(DP), 그리디, 분할정복, 비트마스킹  |
 | [2021-01-21](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-21%5D-Study) | 비트마스킹, 최장 증가 수열(LCS), 정렬, 구현  |
-| [2021-01-22](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-22%5D-Study) | 정렬, 그리디, DP, 구현, 그래프 |
+| [2021-01-22](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-22%5D-Study) | 정렬, 그리디, 다이나믹 프로그래밍, 구현, 그래프 |
 
 
 ### 📅 5주차
@@ -65,7 +65,7 @@
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
 | [2021-01-25](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-25%5D-Study) | 최장 증가 수열, 비트마스크, 트리 |
-| [2021-01-26](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-26%5D-Study) | 시뮬레이션, DP, 자료구조, 수학 |
+| [2021-01-26](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-26%5D-Study) | 시뮬레이션, 다이나믹 프로그래밍, 자료구조, 수학 |
 
 
 

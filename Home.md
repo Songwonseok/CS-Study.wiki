@@ -65,6 +65,8 @@
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
 | [2021-01-25](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-25%5D-Study) | 최장 증가 수열, 비트마스크, 트리 |
+| [2021-01-26](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-26%5D-Study) | 시뮬레이션, DP, 자료구조, 수학 |
+
 
 
 

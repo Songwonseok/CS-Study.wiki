@@ -59,6 +59,8 @@
 
 - [[2021-01-25]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-25%5D-Study)
 - [[2021-01-26]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-26%5D-Study)
+- [[2021-01-27]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-27%5D-Study)
+
 
 </details>
 

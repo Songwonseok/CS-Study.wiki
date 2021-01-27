@@ -66,7 +66,7 @@
 | :--------: | :---------------------------------------: |
 | [2021-01-25](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-25%5D-Study) | 최장 증가 수열, 비트마스크, 트리 |
 | [2021-01-26](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-26%5D-Study) | 시뮬레이션, 다이나믹 프로그래밍, 자료구조, 수학 |
-
+| [2021-01-27](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-27%5D-Study) | 프로그래머스 실력체크 (레벨3) |
 
 
 

@@ -74,7 +74,7 @@
 
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
-| [2021-01-25](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-01%5D-Study) | 프로그래머스 실력체크 |
+| [2021-02-01](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-01%5D-Study) | 프로그래머스 실력체크 |
 
 
 

@@ -75,6 +75,8 @@
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
 | [2021-02-01](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-01%5D-Study) | 프로그래머스 실력체크 |
+| [2021-02-02](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-02%5D-Study) | 정규 표현식, 투 포인터, 브루트포스 |
+
 
 
 

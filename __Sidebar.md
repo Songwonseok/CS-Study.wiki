@@ -9,7 +9,7 @@
 
 
 ### 📝 Study
-<details><summary> 📆 2020년 12월</summary>
+<details><summary> 📆 1 Weeks Study</summary>
 
 <br>
 
@@ -20,21 +20,43 @@
 </details>
 
 
-<details><summary> 📆 2021년 01월</summary>
+<details><summary> 📆 2 Weeks Study</summary>
 
 <br>
 
 - [[2021-01-05]- Study](https://github.com/Songwonseok/CS-Study/wiki/2021-01-05---Study)
 - [[2021-01-06]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-06%5D-Study)
+
+
+</details>
+
+<details><summary> 📆 3 Weeks Study</summary>
+
+<br>
+
 - [[2021-01-11]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-01-11%5D-Study)
 - [[2021-01-12]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-12%5D-Study)
 - [[2021-01-13]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-13%5D-Study)
 - [[2021-01-14]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-14%5D-Study)
 - [[2021-01-15]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-15%5D-Study)
+
+</details>
+
+<details><summary> 📆 4 Weeks Study</summary>
+
+<br>
+
 - [[2021-01-18]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-18%5D-Study)
 - [[2021-01-20]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-20%5D-Study)
 - [[2021-01-21]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-21%5D-Study)
 - [[2021-01-22]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-22%5D-Study)
+
+</details>
+
+<details><summary> 📆 5 Weeks Study</summary>
+
+<br>
+
 - [[2021-01-25]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-25%5D-Study)
 - [[2021-01-26]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-26%5D-Study)
 - [[2021-01-27]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-27%5D-Study)
@@ -43,7 +65,7 @@
 </details>
 
 
-<details><summary> 📆 2021년 02월</summary>
+<details><summary> 📆 6 Weeks Study </summary>
 
 <br>
 

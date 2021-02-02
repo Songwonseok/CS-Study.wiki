@@ -24,7 +24,34 @@
 | 20:00 ~ 21:00 |       알고리즘 코드리뷰       |
 
 ## 📚 알고리즘 문제
-### 📅 1주차
+### 📅 2021/02 Study
+
+|    날짜    |              분류               |
+| :--------: | :---------------------------------------: |
+| [2021-02-01](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-01%5D-Study) | 프로그래머스 실력체크 |
+| [2021-02-02](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-02%5D-Study) | 정규 표현식, 투 포인터, 브루트포스 |
+
+### 📅 2021/01 Study
+
+|    날짜    |              분류               |
+| :--------: | :---------------------------------------: |
+| [2021-01-05](https://github.com/Songwonseok/CS-Study/wiki/2021-01-05---Study) | MST, 문자열, 이분탐색, 정규 표현식 |
+| [2021-01-06](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-06%5D-Study) | 그리디, 문자열, 시뮬레이션, 트리 |
+| [2021-01-11](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-01-11%5D-Study) | 다이나믹 프로그래밍, 힙, 해시, 투 포인터 |
+| [2021-01-12](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-12%5D-Study) | 힙, 정렬, 그리디, 브루트포스 |
+| [2021-01-13](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-13%5D-Study) | 이분탐색, 누적 합, 플로이드-와샬, 시뮬레이션 |
+| [2021-01-14](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-14%5D-Study) | 스택, 큐, 힙, 퀵 정렬, 병합 정렬 |
+| [2021-01-15](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-15%5D-Study) | 분할정복, DFS, 이분탐색, BFS/DFS |
+| [2021-01-18](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-18%5D-Study) | 자료구조, 정렬, 해시, 구현 |
+| [2021-01-20](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-20%5D-Study) | 배낭 문제(DP), 그리디, 분할정복, 비트마스크  |
+| [2021-01-21](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-21%5D-Study) | 비트마스킹, 최장 증가 수열(LCS), 정렬, 구현  |
+| [2021-01-22](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-22%5D-Study) | 정렬, 그리디, 다이나믹 프로그래밍, 구현, 그래프 |
+| [2021-01-25](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-25%5D-Study) | 최장 증가 수열, 비트마스크, 트리 |
+| [2021-01-26](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-26%5D-Study) | 시뮬레이션, 다이나믹 프로그래밍, 자료구조, 수학 |
+| [2021-01-27](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-27%5D-Study) | 프로그래머스 실력체크 (레벨3) |
+
+
+### 📅 2020/12 Study
 
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
@@ -33,49 +60,10 @@
 | [2020-12-31](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-31%5D-Study) | 다익스트라, 백트래킹, 브루트포스 |
 
 
-### 📅 2주차
-
-|    날짜    |              분류               |
-| :--------: | :---------------------------------------: |
-| [2021-01-05](https://github.com/Songwonseok/CS-Study/wiki/2021-01-05---Study) | MST, 문자열, 이분탐색, 정규 표현식 |
-| [2021-01-06](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-06%5D-Study) | 그리디, 문자열, 시뮬레이션, 트리 |
-
-### 📅 3주차
-
-|    날짜    |              분류               |
-| :--------: | :---------------------------------------: |
-| [2021-01-11](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-01-11%5D-Study) | 다이나믹 프로그래밍, 힙, 해시, 투 포인터 |
-| [2021-01-12](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-12%5D-Study) | 힙, 정렬, 그리디, 브루트포스 |
-| [2021-01-13](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-13%5D-Study) | 이분탐색, 누적 합, 플로이드-와샬, 시뮬레이션 |
-| [2021-01-14](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-14%5D-Study) | 스택, 큐, 힙, 퀵 정렬, 병합 정렬 |
-| [2021-01-15](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-15%5D-Study) | 분할정복, DFS, 이분탐색, BFS/DFS |
-
-### 📅 4주차
-
-|    날짜    |              분류               |
-| :--------: | :---------------------------------------: |
-| [2021-01-18](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-18%5D-Study) | 자료구조, 정렬, 해시, 구현 |
-| [2021-01-20](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-20%5D-Study) | 배낭 문제(DP), 그리디, 분할정복, 비트마스크  |
-| [2021-01-21](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-21%5D-Study) | 비트마스킹, 최장 증가 수열(LCS), 정렬, 구현  |
-| [2021-01-22](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-22%5D-Study) | 정렬, 그리디, 다이나믹 프로그래밍, 구현, 그래프 |
-
-
-### 📅 5주차
-
-|    날짜    |              분류               |
-| :--------: | :---------------------------------------: |
-| [2021-01-25](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-25%5D-Study) | 최장 증가 수열, 비트마스크, 트리 |
-| [2021-01-26](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-26%5D-Study) | 시뮬레이션, 다이나믹 프로그래밍, 자료구조, 수학 |
-| [2021-01-27](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-01-27%5D-Study) | 프로그래머스 실력체크 (레벨3) |
 
 
 
-### 📅 6주차
 
-|    날짜    |              분류               |
-| :--------: | :---------------------------------------: |
-| [2021-02-01](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-01%5D-Study) | 프로그래머스 실력체크 |
-| [2021-02-02](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-02%5D-Study) | 정규 표현식, 투 포인터, 브루트포스 |
 
 
 

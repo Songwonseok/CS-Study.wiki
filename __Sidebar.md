@@ -85,6 +85,13 @@
 
 </details>
 
+<details><summary> 📆 8 Weeks Study </summary>
+
+<br>
+
+- [[2021-02-17]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-17%5D-Study)
+
+</details>
 
 
 

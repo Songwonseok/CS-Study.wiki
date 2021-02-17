@@ -33,6 +33,7 @@
 | [2021-02-03](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-03%5D-Study) | 프로그래머스 실력체크 (카카오 레벨2~3)|
 | [2021-02-09](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-09%5D-Study) | 프로그래머스 실력체크 (레벨2~3)|
 | [2021-02-10](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-10%5D-Study) | 프로그래머스 실력체크 (카카오 레벨1~2)|
+| [2021-02-10](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-17%5D-Study) | 프로그래머스 실력체크 (카카오 레벨1~2)|
 
 ### 📅 2021/01 Study
 

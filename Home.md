@@ -1,5 +1,5 @@
 ## 🌳 Rule
-- 스터디는 매주 월~금 진행
+- **스터디는 매주 월~금 진행(월수금: 알고리즘, 화목: CS)**
 - 매일 아침 CS주제와 알고리즘 문제를 선정하여 [wiki](https://github.com/Songwonseok/CS-Study/wiki) 작성
 - 학습한 CS는 마크다운으로 정리해서 17시까지 PR을 생성
 - 학습내용 공유는 자신이 이해한 내용을 가르치듯이 설명
@@ -35,6 +35,7 @@
 | [2021-02-10](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-10%5D-Study) | 프로그래머스 실력체크 (카카오 레벨1~2)|
 | [2021-02-17](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-17%5D-Study) | 프로그래머스 실력체크 (카카오 레벨1~2)|
 | [2021-02-19](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-19%5D-Study) | 세그먼트 트리, 문자열, 브루트포스, 기하학|
+| [2021-02-22](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-22%5D-Study) | 시뮬레이션, 그래프, 트리, 문자열|
 
 ### 📅 2021/01 Study
 

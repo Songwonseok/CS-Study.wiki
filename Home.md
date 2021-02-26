@@ -37,6 +37,7 @@
 | [2021-02-19](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-19%5D-Study) | 세그먼트 트리, 문자열, 브루트포스, 기하학|
 | [2021-02-22](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-22%5D-Study) | 시뮬레이션, 그래프, 트리, 문자열|
 | [2021-02-24](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-24%5D-Study) | 세그먼트 트리, 트리, 다이나믹 프로그래밍, 분할정복|
+| [2021-02-26](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-02-26%5D-Study) | 프로그래머스 실력체크 (카카오 레벨2)|
 
 ### 📅 2021/01 Study
 

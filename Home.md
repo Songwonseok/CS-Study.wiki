@@ -28,6 +28,8 @@
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
 | [2021-03-03](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-03-03%5D-Study) | 부르트포스, 수학, 그리디, 다이나믹 프로그래밍 |
+| [2021-03-04](https://github.com/Songwonseok/CS-Study/wiki/%5B2021-03-04%5D-Study) | CS - Day |
+
 
 ### 📅 2021/02 Study
 
